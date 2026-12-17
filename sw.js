@@ -1,5 +1,5 @@
-const CACHE = "novena-v6";
-const ARCHIVOS = ["./", "index.html", "estilos.css", "app.js", "datos/textos.js", "datos/turnos.js", "manifest.json", "icono.svg", "icono-192.png", "icono-512.png", "apple-touch-icon.png", "compartir/novenas-1200x630.png"];
+const CACHE = "novena-v7";
+const ARCHIVOS = ["./", "index.html", "estilos.css", "app.js", "datos/textos.js", "datos/turnos.js", "manifest.json", "icono.svg", "icono-192.png", "icono-512.png", "apple-touch-icon.png", "compartir/novenas-1200x630.png", "assets/fonts/newsreader/newsreader-latin.woff2", "assets/fonts/newsreader/newsreader-latin-ext.woff2", "assets/fonts/manrope/manrope-latin.woff2", "assets/fonts/manrope/manrope-latin-ext.woff2"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS))); });
 self.addEventListener("activate", e => {
   e.waitUntil((async () => {
