@@ -73,5 +73,5 @@ gozos: [
 `¡Ven, Salvador nuestro, por quien suspiramos! ¡Ven a nuestras almas! ¡Ven, no tardes tanto!`,
 ],
 // Uno por día, del 16 al 24 (opcional)
-villancicos: ["", "", "", "", "", "", "", "", ""],
+villancicos: ["Tutaina tuturumá tutaina tuturumaina tutaina tuturumá turumá tutaina tuturumaina Los pastores de Belén vienen a adorar al niño la Virgen y San José los reciben con cariño Tutaina... Tres reyes vienen también con incienso, mirra y oro a ofrendar a Dios su bien como el más grande tesoro Tutaina... Vamos todos a cantar con amor y alegría porque acaba de llegar de los cielos el Mesías Tutaina...", "Pero mira cómo beben los peces en el río Pero mira cómo beben por ver al Dios nacido Beben y beben y vuelven a beber Los peces en el río  por ver a Dios nacer. La Virgen está lavando y tendiendo en el romero los pajaritos cantando y el romero floreciendo. Pero mira cómo beben los peces en el río Pero mira cómo beben por ver al Dios nacido Beben y beben y vuelven a beber Los peces en el río por ver a Dios nacer. La Virgen se está peinando entre cortina y cortina los cabellos son de oro y el peine de plata fina. Pero mira cómo beben los peces en el río Pero mira cómo beben por ver al Dios nacido Beben y Beben y vuelven a Beber Los peces en el río por ver a Dios nacer. ", "", "", "", "", "", "", ""],
 };
