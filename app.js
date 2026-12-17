@@ -50,6 +50,12 @@ for (const meta of [
 
 function lectura() {
   const N = NOVENA;
+  const villancico = N.villancicos[(dia - 16) % N.villancicos.length];
+  const letraVillancico = villancico
+    ? titulo("Villancico")
+      + `<h3 class="nombre-villancico">${villancico.titulo}</h3>`
+      + villancico.letra.split("\n\n").map(estrofa => `<p class="estrofa-villancico">${estrofa}</p>`).join("")
+    : titulo("Villancico") + parrafo("Letra pendiente de agregar.", "falta");
   return titulo(`Día ${dia-15}: oración del día`) + parrafo(N.consideraciones[dia-16])
     + titulo("Oración para todos los días") + parrafo(N.todosLosDias)
     + rezo(N.gloria) + repetir(3, "Gloria")
@@ -60,7 +66,7 @@ function lectura() {
     + titulo("Gozos")
     + N.gozos.map((g, i) => parrafo(`${i+1}. ${g}`) + parrafo(N.estribillos[i % N.estribillos.length], "coro")).join("")
     + titulo("Oración al Niño Jesús") + parrafo(N.ninoJesus)
-    + titulo("Villancico") + parrafo(N.villancicos[dia-16] || "¡A cantar el villancico!", "todos");
+    + letraVillancico;
 }
 
 function pintar() {

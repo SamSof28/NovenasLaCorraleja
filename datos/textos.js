@@ -72,6 +72,140 @@ gozos: [
 `¡Ven ante mis ojos, de ti enamorados! ¡Bese ya tus plantas! ¡Bese ya tus manos! ¡Prosternado en tierra, te tiendo los brazos, y aún más que mis frases, te dice mi llanto!`,
 `¡Ven, Salvador nuestro, por quien suspiramos! ¡Ven a nuestras almas! ¡Ven, no tardes tanto!`,
 ],
-// Uno por día, del 16 al 24 (opcional)
-villancicos: ["Tutaina tuturumá tutaina tuturumaina tutaina tuturumá turumá tutaina tuturumaina Los pastores de Belén vienen a adorar al niño la Virgen y San José los reciben con cariño Tutaina... Tres reyes vienen también con incienso, mirra y oro a ofrendar a Dios su bien como el más grande tesoro Tutaina... Vamos todos a cantar con amor y alegría porque acaba de llegar de los cielos el Mesías Tutaina...", "Pero mira cómo beben los peces en el río Pero mira cómo beben por ver al Dios nacido Beben y beben y vuelven a beber Los peces en el río  por ver a Dios nacer. La Virgen está lavando y tendiendo en el romero los pajaritos cantando y el romero floreciendo. Pero mira cómo beben los peces en el río Pero mira cómo beben por ver al Dios nacido Beben y beben y vuelven a beber Los peces en el río por ver a Dios nacer. La Virgen se está peinando entre cortina y cortina los cabellos son de oro y el peine de plata fina. Pero mira cómo beben los peces en el río Pero mira cómo beben por ver al Dios nacido Beben y Beben y vuelven a Beber Los peces en el río por ver a Dios nacer. ", "", "", "", "", "", "", ""],
+// Se alternan en los nueve días, del 16 al 24 de diciembre.
+villancicos: [
+  {
+    titulo: "Tutaina",
+    letra: `Tutaina tuturumá,
+tutaina tuturumaina.
+Tutaina tuturumá, turumá,
+tutaina tuturumaina.
+
+Los pastores de Belén
+vienen a adorar al Niño.
+La Virgen y San José
+los reciben con cariño.
+
+Tutaina tuturumá,
+tutaina tuturumaina.
+Tutaina tuturumá, turumá,
+tutaina tuturumaina.
+
+Tres reyes vienen también
+con incienso, mirra y oro,
+a ofrendar a Dios su bien
+como el más grande tesoro.
+
+Tutaina tuturumá,
+tutaina tuturumaina.
+Tutaina tuturumá, turumá,
+tutaina tuturumaina.
+
+Vamos todos a cantar
+con amor y alegría,
+porque acaba de llegar
+de los cielos el Mesías.
+
+Tutaina tuturumá,
+tutaina tuturumaina.
+Tutaina tuturumá, turumá,
+tutaina tuturumaina.`
+  },
+  {
+    titulo: "Los peces en el río",
+    letra: `Pero mira cómo beben
+los peces en el río.
+Pero mira cómo beben
+por ver al Dios nacido.
+Beben y beben
+y vuelven a beber.
+Los peces en el río
+por ver a Dios nacer.
+
+La Virgen está lavando
+y tendiendo en el romero.
+Los pajaritos cantando
+y el romero floreciendo.
+
+Pero mira cómo beben
+los peces en el río.
+Pero mira cómo beben
+por ver al Dios nacido.
+Beben y beben
+y vuelven a beber.
+Los peces en el río
+por ver a Dios nacer.
+
+La Virgen se está peinando
+entre cortina y cortina.
+Los cabellos son de oro
+y el peine de plata fina.
+
+Pero mira cómo beben
+los peces en el río.
+Pero mira cómo beben
+por ver al Dios nacido.
+Beben y beben
+y vuelven a beber.
+Los peces en el río
+por ver a Dios nacer.`
+  },
+
+  {
+    titulo: "Burrito Sabanero",
+    letra: `Con mi burrito sabanero voy camino de Belén,
+con mi burrito sabanero voy camino de Belén,
+si me ven, si me ven voy camino de Belén
+si me ven, si me ven voy camino de Belén
+
+El lucerito mañanero ilumina mi sendero,
+el lucerito mañanero ilumina mi sendero
+si me ven, si me ven voy camino de Belén
+si me ven, si me ven voy camino de Belén
+
+En mi burrito voy cantando, mi burrito va trotando,
+En mi burrito voy cantando mi burrito va trotando
+si me ven, si me ven voy camino de Belén
+si me ven si me ven voy camino de Belén
+
+Tuki tuki tuki tuki,tuki tuki tuki
+ta apurate mi burrito que ya vamos a llegar
+
+Tuki tuki tuki tuki,tuki tuki tuki tuu
+apurate mi burrito vamos a ver a Jesús
+
+Con mi burrito sabanero voy camino de Belén
+con mi burrito sabanero voy camino de Belén
+si me ven si me ven voy camino de Belén
+si me ven si me ven voy camino de Belén
+
+El lucerito mañanero ilumina mi sendero,
+el lucerito mañanero ilumina mi sendero
+Si me ven, si me ven voy camino de Belén
+si me ven, si me ven voy camino de Belén
+
+En mi burrito voy cantando, mi burrito va trotando,
+En mi cuatrico voy cantando mi burrito va trotando
+si me ven, si me ven voy camino de Belén
+si me ven, si me ven voy camino de Belén
+
+Tuki tuki tuki tuki,tuki tuki tuki
+ta apurate mi burrito que ya vamos a llegar
+
+Tuki tuki tuki tuki,tuki tuki tuki tuu
+apurate mi burrito vamos a ver a Jesús.
+
+Con mi burrito sabanero
+voy camino de Belén
+con mi burrito sabanero
+voy camino de Belén
+
+si me ven, si me ven voy camino de Belén
+si me ven, si me ven voy camino de Belén
+si me ven, si me ven voy camino de Belén
+si me ven, si me ven voy camino de Belén.
+
+`
+  }
+],
 };

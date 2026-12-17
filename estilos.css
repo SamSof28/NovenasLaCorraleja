@@ -73,6 +73,8 @@ main p:not(.todos):not(.coro){letter-spacing:.002em}
   100%{transform:translateY(0) scaleY(1);filter:brightness(1)}
 }
 .falta{color:var(--baya);border:2px dashed var(--baya);padding:10px}
+.nombre-villancico{color:var(--baya);margin-top:.25em}
+.estrofa-villancico{padding:.35em 0;white-space:pre-line}
 @media (max-width:420px){
   h1{font-size:calc(var(--titulo-app) - .13em)}
   #velas{gap:0}
