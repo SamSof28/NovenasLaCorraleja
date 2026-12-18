@@ -16,7 +16,7 @@ La familia. Hoy lee principalmente una persona y los demás responden y cantan, 
 
 ## Qué hace hoy
 
-- **Hoy:** muestra el turno del día (casa y hora). Entre el 16 y el 24 de diciembre selecciona la fecha del celular; el resto del año muestra el día 1.
+- **Al entrar:** entre el 16 y el 24 de diciembre detecta la fecha del celular y abre directamente la lectura de ese día, sin quedar en un día guardado anteriormente. El botón **Hoy** muestra el turno (casa y hora); el resto del año indica que la novena aún no comienza.
 - **Leer:** toda la novena seguida, con un estribillo escrito después de cada gozo.
 - **Turnos:** los nueve días en una lista.
 - **Velas:** nueve botones para cambiar de día.
