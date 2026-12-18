@@ -1,12 +1,14 @@
 const $ = s => document.querySelector(s);
 const ahora = new Date();
 const hoy = ahora.getMonth() === 11 && ahora.getDate() >= 16 && ahora.getDate() <= 24 ? ahora.getDate() : null;
-let dia = hoy || 16, vista = "hoy", letra = 20;
+let dia = hoy || 16, vista = hoy ? "leer" : "hoy", letra = 20;
 let contadores = {};
 try { letra = +localStorage.getItem("letra") || 20; } catch {}
 try {
-  dia = +(localStorage.getItem("dia")) || dia;
-  vista = localStorage.getItem("vista") || vista;
+  if (!hoy) {
+    dia = +(localStorage.getItem("dia")) || dia;
+    vista = localStorage.getItem("vista") || vista;
+  }
   contadores = JSON.parse(localStorage.getItem("contadores") || "{}");
 } catch {}
 if (!hoy) vista = "hoy";
