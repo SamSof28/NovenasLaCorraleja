@@ -61,7 +61,7 @@ estribillos: [
 gozos: [
 `¡Oh, Sapiencia suma del Dios soberano, que a infantil alcance te rebajas sacro! ¡Oh, Divino Niño, ven para enseñarnos la prudencia que hace verdaderos sabios!`,
 `¡Oh, Adonai potente que, a Moisés hablando, de Israel al pueblo diste los mandatos! ¡Ah, ven prontamente para rescatarnos, y que un niño débil muestre fuerte el brazo!`,
-`¡Oh, raíz sagrada de Jesé, que en lo alto presentas al orbe tu fragante nardo! Dulcísimo Niño que has sido llamado Lirio de los valles, Bella flor del campo.`,
+`¡Oh, raíz sagrada de Jesús, que en lo alto presentas al orbe tu fragante nardo! Dulcísimo Niño que has sido llamado Lirio de los valles, Bella flor del campo.`,
 `¡Llave de David que abre al desterrado las cerradas puertas de regio palacio! ¡Sácanos, oh Niño, con tu blanca mano, de la cárcel triste que labró el pecado!`,
 `¡Oh, lumbre de Oriente, sol de eternos rayos, que entre las tinieblas tu esplendor veamos! Niño tan precioso, dicha del cristiano, luzca la sonrisa de tus dulces labios.`,
 `¡Espejo sin mancha, santo de los santos, sin igual imagen del Dios soberano! ¡Borra nuestras culpas, salva al desterrado y en forma de niño da al mísero amparo!`,
