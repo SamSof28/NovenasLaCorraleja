@@ -70,7 +70,7 @@ gozos: [
 `¡Ven, que ya María previene sus brazos, do su Niño vean en tiempo cercano! ¡Ven, que ya José, con anhelo sacro, se dispone a hacerse de tu amor sagrario!. Ven a nuestras almas, ven no tardes tanto.`,
 `¡Del débil auxilio, del doliente amparo, consuelo del triste, luz del desterrado! ¡Vida de mi vida, mi dueño adorado, mi constante amigo, mi divino hermano!. Ven a nuestras almas, ven no tardes tanto.`,
 `¡Ven ante mis ojos, de ti enamorados! ¡Bese ya tus plantas! ¡Bese ya tus manos! ¡Prosternado en tierra, te tiendo los brazos, y aún más que mis frases, te dice mi llanto!. Ven a nuestras almas, ven no tardes tanto.`,
-`¡Ven, Salvador nuestro, por quien suspiramos! ¡Ven a nuestras almas! ¡Ven, no tardes tanto!. Ven a nuestras almas, ven no tardes tanto.`,
+`¡Ven, Salvador nuestro, por quien suspiramos! ¡Ven a nuestras almas! ¡Ven, no tardes tanto!.`,
 ],
 // Se alternan en los nueve días, del 16 al 24 de diciembre.
 villancicos: [
